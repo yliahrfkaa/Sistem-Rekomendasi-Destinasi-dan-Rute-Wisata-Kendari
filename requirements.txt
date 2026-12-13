@@ -1,8 +1,9 @@
 streamlit
-pandas
-numpy
-scikit-learn==1.6.1
-joblib
-openpyxl
-folium
 streamlit-folium
+folium
+joblib
+matplotlib
+numpy
+pandas
+scikit-learn
+openpyxl

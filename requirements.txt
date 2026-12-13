@@ -1,8 +1,7 @@
 streamlit
-scikit-learn==1.6.1
-numpy
 pandas
+numpy
+scikit-learn
 joblib
 openpyxl
-folium
-streamlit-folium
+pydeck

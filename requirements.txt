@@ -1,0 +1,8 @@
+streamlit
+scikit-learn==1.6.1
+numpy
+pandas
+joblib
+openpyxl
+folium
+streamlit-folium
